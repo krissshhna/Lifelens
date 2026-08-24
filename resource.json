@@ -1,0 +1,5 @@
+{
+  "title": "LifeLens",
+  "description": "Live place discovery and decision support.",
+  "componentScope": { "supportedIntents": [{ "intent": "discover", "description": "Find places and recommendations." }] }
+}

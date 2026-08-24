@@ -1,0 +1,10 @@
+[
+	{
+		"component": "hyperdart",
+		"title": "hyperdart6",
+		"description": "Live place discovery and decision support.",
+		"query": "nearby places",
+		"category": "Discovery",
+		"url": "/hyperdart"
+	}
+]
